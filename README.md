@@ -82,6 +82,7 @@ Maintained by [@vaib25vicky](https://twitter.com/vaib25vicky) with contributions
 * [Error Prone – Static Analysis Tool](https://github.com/google/error-prone)
 * [Findbugs – Find Bugs in Java Programs](http://findbugs.sourceforge.net/downloads.html)
 * [Find Security Bugs – A SpotBugs plugin for security audits of Java web applications.](https://github.com/find-sec-bugs/find-sec-bugs/)
+* [OSV Supply Chain Vulnerabilities MCP](https://github.com/theluckystrike/osv-supply-chain-vulnerabilities-mcp) - Zero-key MCP server for checking mobile dependency CVEs across the Open Source Vulnerabilities database.
 * [Flow Droid – Static Data Flow Tracker](https://github.com/secure-software-engineering/FlowDroid)
 * [Smali/Baksmali – Assembler/Disassembler for the dex format](https://github.com/JesusFreke/smali)
 * [Smali-CFGs – Smali Control Flow Graph’s](https://github.com/EugenioDelfa/Smali-CFGs)
