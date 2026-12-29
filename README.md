@@ -267,6 +267,7 @@ Maintained by [@vaib25vicky](https://twitter.com/vaib25vicky) with contributions
 * [Myriam iOS](https://github.com/GeoSn0w/Myriam)
 * [iWep Pro - wireless suite of useful applications used to turn your iOS device into a wireless network diagnostic tool](https://itunes.apple.com/us/app/iweppro/id578135585?mt=8)
 * [Burp Suite](https://portswigger.net/burp/communitydownload)
+* [ProxyLens](https://github.com/robs12134/proxylens) - Open-source multi-protocol HTTP/HTTPS/gRPC/MQTT debugging proxy with automated Android ADB reverse, iOS Simulator `simctl`, and `.mobileconfig` cert onboarding, Live Web Inspector, CLI, and 32 MCP tools.
 * [Cycript](https://cydia.saurik.com/api/latest/3)
 * [needle - The iOS Security Testing Framework](https://github.com/FSecureLABS/needle)
 * [iLEAPP - iOS Logs, Events, And Preferences Parser](https://github.com/abrignoni/iLEAPP)
